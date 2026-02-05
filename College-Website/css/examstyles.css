@@ -1,0 +1,144 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    text-align: center;
+    color: darkblue;
+    display: flex;
+    flex-direction: column; /* Align items in a column */
+    align-items: center; /* Center items horizontally */
+    font-size: 20px;
+    margin-right: 40px; /* Add margin to move logo towards the center */
+}
+
+.double-bold {
+    font-size: 45px;
+    font-weight: bold;
+    text-shadow: 1px 0 black, -1px 0 black, 0 1px black, 0 -1px black; /* Creates a double bold effect */
+}
+
+.auto {
+    color: red;
+    font-size: 20px;
+}
+
+.college-info {
+    flex-grow: 1;
+    margin-left: 20px; /* Adds some space between the logo and college info */
+}
+
+.contact-info {
+    font-size: 20px;
+    text-align: right;
+    margin-left: 30px;
+}
+
+.contact-info div {
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.contact-info img {
+    margin-right: 5px;
+}
+
+.scrolling-text-x {
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    box-sizing: border-box;
+    animation: scroll-x 10s linear infinite;
+    color: red;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px 0;
+}
+
+
+@keyframes scroll-x {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+}
+
+
+/* Navigation container styling */
+.nav-container {
+    display: block;
+    margin: 0 auto;
+    width: 80%; /* Adjust the width as needed */
+}
+
+/* Navigation links styling */
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around; /* Adjust spacing between links */
+    gap: 10px; /* Space between links */
+    padding: 10px;
+    background-color: darkblue; /* Background color for navigation */
+}
+
+/* Individual link styling */
+.nav-links a {
+    color: white; /* Text color */
+    text-decoration: none; /* Remove underline from links */
+    font-size: 15px;
+    padding: 8px 16px; /* Padding for each link */
+    transition: background-color 0.3s; /* Smooth transition for background color on hover */
+}
+
+/* Hover effect for links */
+.nav-links a:hover {
+    background-color: #555; /* Adjust the hover background color as needed */
+}
+
+ .container {
+            display: flex;
+            margin: 20px;
+        }
+
+        .pdf-container {
+            width: 70%; /* PDF container takes up 70% of the width */
+            height: 600px; /* Adjust height as needed */
+            overflow: hidden; /* Hide default scrollbars */
+            position: relative;
+            margin-right: 20px; /* Space between PDF and other content */
+            border: 1px solid #ddd; /* Optional border for better visibility */
+        }
+
+        .pdf-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .para{
+width:70%;
+}
+        .pdf-header {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.8); /* Semi-transparent background */
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+            z-index: 1; /* Ensure the header is above the PDF content */
+        }    
+   
+    
+    

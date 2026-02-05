@@ -1,0 +1,109 @@
+ body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .header {
+            background-color: darkblue;
+            padding: 10px;
+            display: flex; /* Align items in a row */
+            justify-content: space-between; /* Space between elements */
+            align-items: center; /* Vertically center elements */
+            overflow: hidden; /* Hide any overflow content */
+            position: relative; /* Relative positioning for absolute elements */
+        }
+        .admission-heading {
+            color: white;
+            font-size: 18px;
+            margin: 0;
+            background-color: red;
+            padding: 5px;
+            display: inline-block;
+        }
+        .scrolling-text-container {
+            position: absolute;
+            left: 40%;
+            transform: translateX(-70%); /* Center the scrolling text container */
+            overflow: hidden; /* Hide overflow for scrolling effect */
+            white-space: nowrap; /* Prevent line breaks */
+        }
+        .scrolling-text {
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+            animation: scrollText 10s linear infinite; /* Apply the scrolling animation */
+        }
+        .verification {
+            color: white;
+            font-size: 16px;
+            margin: 0;
+            text-align: center; /* Center the text */
+        }
+        /* Scrolling animation */
+        @keyframes scrollText {
+            0% { transform: translateX(100%); } /* Start from right */
+            100% { transform: translateX(-100%); } /* Move to left */
+        }
+        .nav-links {
+            display: flex; /* Align items in a row */
+            gap: 30px; /* Space between links */
+            padding: 10px;
+            background-color: darkblue;
+            align-items: center; /* Align items vertically center */
+        }
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            padding: 5px;
+        }
+        .logo {
+            text-align: center;
+            color: darkblue;
+            display: flex;
+            flex-direction: column; /* Align items in a column */
+            align-items: center; /* Center items horizontally */
+            font-size: 20px;
+        }
+        .double-bold {
+            font-size: 35px;
+            font-weight: bold;
+            text-shadow: 1px 0 black, -1px 0 black, 0 1px black, 0 -1px black; /* Creates a double bold effect */
+        }
+        .auto {
+            color: red;
+            font-size: 20px;
+        }
+.dropdown-container {
+            position: relative;
+            display: inline-block;
+            
+        }
+        .dropdown-label {
+            cursor: pointer;
+            padding: 10px;color:white;
+                        display: block;
+        }
+        .dropdown-menu {
+            display: none;
+            position: absolute;
+            background-color: #f4f4f4;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            min-width: 160px;
+            z-index: 1;
+        }
+        .dropdown-item {
+            padding: 10px;
+            cursor: pointer;
+        }
+        .dropdown-item:hover {
+            background-color: #ddd;
+        }
+video {
+            display: block;
+            width: 100%;
+            max-height: 600px;
+            margin-top: 20px;
+            object-fit: cover;
+        }
